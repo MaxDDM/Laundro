@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation_graph"
+    app:startDestination="@id/startFragment">
+
+    <fragment
+        android:id="@+id/startFragment"
+        android:name="com.example.laundro.reg_and_login.ui.fragment.StartFragment"
+        android:label="StartFragment"
+        tools:layout="@layout/start_fragment">
+        <action
+            android:id="@+id/action_startFragment_to_regFragment"
+            app:destination="@id/regFragment" />
+        <action
+            android:id="@+id/action_startFragment_to_loginFragment"
+            app:destination="@id/loginFragment" />
+        <action
+            android:id="@+id/action_startFragment_to_mainFragment"
+            app:destination="@id/mainFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/regFragment"
+        android:name="com.example.laundro.reg_and_login.ui.fragment.RegFragment"
+        android:label="RegFragment"
+        tools:layout="@layout/register_fragment">
+        <action
+            android:id="@+id/action_regFragment_to_emailVerifyFragment"
+            app:destination="@id/emailVerifyFragment" />
+        <action
+            android:id="@+id/action_regFragment_to_mainFragment"
+            app:destination="@id/mainFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.laundro.reg_and_login.ui.fragment.LoginFragment"
+        android:label="LoginFragment"
+        tools:layout="@layout/login_fragment">
+        <action
+            android:id="@+id/action_loginFragment_to_mainFragment"
+            app:destination="@id/mainFragment" />
+    </fragment>
+
+    <dialog
+        android:id="@+id/emailVerifyFragment"
+        android:name="com.example.laundro.reg_and_login.ui.fragment.EmailVerifyFragment"
+        android:label="EmailVerifyFragment" />
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.laundro.main.ui.fragment.MainFragment"
+        android:label="main_fragment"
+        tools:layout="@layout/main_fragment" >
+        <action
+            android:id="@+id/action_mainFragment_to_addClothFragment"
+            app:destination="@id/addClothFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/addClothFragment"
+        android:name="com.example.laundro.add_cloth.ui.fragment.AddClothFragment"
+        android:label="add_cloth_fragment"
+        tools:layout="@layout/add_cloth_fragment" />
+</navigation>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/ic_background"
+    tools:context="com.example.laundro.reg_and_login.ui.fragment.LoginFragment">
+
+    <ImageButton
+        android:id="@+id/backBtn"
+        style="@style/BackButton"/>
+
+    <TextView
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="72dp"
+        android:text="@string/Login"
+        style="@style/Header"/>
+
+    <FrameLayout
+        android:id="@+id/googleLogin"
+        style="@style/GoogleFrameLayout">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            style="@style/Shapeable" />
+
+        <ImageView
+            style="@style/GoogleImage"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="56dp"
+            android:layout_gravity="center_vertical"
+            android:textSize="18sp"
+            android:text="Войти с помощью Google"
+            style="@style/BlackBoldText"/>
+
+    </FrameLayout>
+
+    <FrameLayout
+        style="@style/FrameLayoutStyle"
+        android:layout_marginTop="140dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            style="@style/Shapeable" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TextInputLayout"
+            android:id="@+id/emailInputLayout"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:hint="Адрес электронной почты">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/emailEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:inputType="textEmailAddress"
+                style="@style/InputText"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TextInputLayout"
+            android:id="@+id/passwordInputLayout"
+            android:layout_marginTop="79dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:hint="@string/pastePassword">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/passwordEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:inputType="textPassword"
+                style="@style/InputText"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <ImageButton
+            android:id="@+id/passwordHideBtn"
+            style="@style/HideButton"
+            android:layout_marginTop="87.5dp"
+            android:layout_marginEnd="16dp"/>
+
+        <TextView
+            android:id="@+id/forgotPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_marginTop="142dp"
+            android:layout_marginStart="27.5dp"
+            android:text="@string/forgot_password"
+            android:textSize="14sp"
+            style="@style/LilacText"/>
+
+        <Button
+            android:id="@+id/loginBtn"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="186dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="24dp"
+            android:text="@string/Enter"
+            style="@style/LilacButton"
+            android:backgroundTint="@color/gray_light"/>
+
+    </FrameLayout>
+
+</FrameLayout>

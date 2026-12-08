@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Laundro</string>
+    <string name="welcome">Добро пожаловать\nв Laundro!</string>
+    <string name="we_help">Мы поможем стирать правильно, чтобы\nлюбимые вещи радовали дольше</string>
+    <string name="Enter">Войти</string>
+    <string name="Register">Зарегистрироваться</string>
+    <string name="no_reg">Продолжить без регистрации</string>
+    <string name="Registration">Регистрация</string>
+    <string name="password">Пароль</string>
+    <string name="agreement">Нажимая на кнопку, ты соглашаещься\nс Политикой конфиденциальности</string>
+    <string name="Login">Вход</string>
+    <string name="forgot_password">Забыли пароль?</string>
+    <string name="come_up_with_password">Придумай пароль</string>
+    <string name="repeat_password">Повтори пароль</string>
+    <string name="pastePassword">Введите пароль</string>
+    <string name="emailVerify">На вашу почту отправлено письмо\nПодтвердите почту, вернитесь на страницу регистрации и снова нажмите на кнопку \"Зарегистрироваться\".\nНе забудьте проверить папку \"Спам\".</string>
+    <string name="close">Выйти</string>
+    <string name="repeatEmailVerify">Отправить повторно</string>
+    <string name="my_wardrobe">Мой гардероб</string>
+    <string name="search">Поиск</string>
+    <string name="no_clothes">Пока нет записей</string>
+    <string name="main_fragment_text">Добавь любимые вещи — а мы\nподскажем, как бережно за ними\nухаживать, чтобы сохранить на долго.</string>
+    <string name="scan">Сканировать</string>
+    <string name="sign">Ярлык</string>
+    <string name="obligatory">Обязательно</string>
+    <string name="clothName">Название</string>
+    <string name="photo">Фотографии</string>
+    <string name="addCloth">Добавление вещи</string>
+</resources>

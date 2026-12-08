@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "185768084678",
+    "project_id": "laundro-8bbff",
+    "storage_bucket": "laundro-8bbff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:185768084678:android:6ef67947d9546789b503c7",
+        "android_client_info": {
+          "package_name": "com.example.laundro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "185768084678-b944m7pd87qacfjasrg82pgt4spoa3i2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.laundro",
+            "certificate_hash": "9cce8b2d87b3dc77777db4947d48bc91a63532b7"
+          }
+        },
+        {
+          "client_id": "185768084678-vccklrjdt7ieo9a8dhoa2v0jv6djloc6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQdH471nGaho22NGkXeMjPC6OSgC6o7-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "185768084678-vccklrjdt7ieo9a8dhoa2v0jv6djloc6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

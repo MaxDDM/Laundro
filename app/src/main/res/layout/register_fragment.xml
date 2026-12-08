@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/ic_background"
+    tools:context="com.example.laundro.reg_and_login.ui.fragment.RegFragment">
+
+    <ImageButton
+        android:id="@+id/backBtn"
+        style="@style/BackButton"/>
+
+    <TextView
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="72dp"
+        android:text="@string/Registration"
+        style="@style/Header"/>
+
+    <FrameLayout
+        android:id="@+id/googleReg"
+        style="@style/GoogleFrameLayout">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            style="@style/Shapeable" />
+
+        <ImageView
+            style="@style/GoogleImage"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="56dp"
+            android:layout_gravity="center_vertical"
+            android:textSize="18sp"
+            android:text="Войти с помощью Google"
+            style="@style/BlackBoldText"/>
+
+    </FrameLayout>
+
+    <FrameLayout
+        style="@style/FrameLayoutStyle"
+        android:layout_marginTop="140dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            style="@style/Shapeable" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TextInputLayout"
+            android:id="@+id/nameInputLayout"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:hint="Имя">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/nameEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:inputType="textPersonName"
+                style="@style/InputText"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TextInputLayout"
+            android:id="@+id/emailInputLayout"
+            android:layout_marginTop="79dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:hint="Адрес электронной почты">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/emailEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:inputType="textEmailAddress"
+                style="@style/InputText"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="158dp"
+            android:layout_marginStart="16dp"
+            android:text="@string/password"
+            android:textSize="16sp"
+            style="@style/BlackBoldText" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TextInputLayout"
+            android:id="@+id/passwordInputLayout"
+            android:layout_marginTop="180dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:hint="@string/come_up_with_password">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/passwordEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:inputType="textPassword"
+                style="@style/InputText"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <ImageButton
+            style="@style/HideButton"
+            android:id="@+id/passwordHideBtn"
+            android:layout_marginTop="189dp"
+            android:layout_marginEnd="16dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TextInputLayout"
+            android:id="@+id/repeatPasswordInputLayout"
+            android:layout_marginTop="243dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="59dp"
+            android:hint="@string/repeat_password">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/repeatPasswordEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:inputType="textPassword"
+                style="@style/InputText"/>
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <ImageButton
+            android:id="@+id/repeatPasswordHideBtn"
+            android:layout_marginTop="252dp"
+            android:layout_marginEnd="16dp"
+            style="@style/HideButton"/>
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/agreementCheckbox"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="306dp"
+            android:layout_marginBottom="24dp"
+            android:textSize="12sp"
+            android:text="@string/agreement"
+            android:textColorLink="@color/gray"
+            android:linksClickable="true"
+            android:paddingStart="16dp"
+            android:paddingEnd="0dp"
+            style="@style/GrayText"/>
+
+    </FrameLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/regBtn"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="533dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:text="@string/Register"
+        style="@style/LilacButton"
+        android:backgroundTint="@color/gray_middle"
+        android:enabled="false"/>
+
+</FrameLayout>

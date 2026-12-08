@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/clothesFragment"
+        android:icon="@drawable/nav_clothes_selector"/>
+    <item
+        android:id="@+id/remindersFragment"
+        android:icon="@drawable/nav_reminders_selector" />
+    <item
+        android:id="@+id/laundryFragment"
+        android:icon="@drawable/nav_laundry_selector" />
+    <item
+        android:id="@+id/accountFragment"
+        android:icon="@drawable/nav_account_selector" />
+</menu>

@@ -1,0 +1,668 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/ic_background"
+    tools:context="com.example.laundro.add_cloth.ui.fragment.AddClothFragment">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="24dp"
+        android:layout_marginTop="20dp">
+
+        <ImageButton
+            android:id="@+id/closeBtn"
+            style="@style/CloseButtonStyle"/>
+
+        <TextView
+            android:layout_marginStart="56dp"
+            android:text="@string/addCloth"
+            style="@style/Header"/>
+    </FrameLayout>
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="56dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <FrameLayout
+                style="@style/FrameLayoutStyle">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    style="@style/Shapeable" />
+
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginBottom="32dp"
+                    android:src="@drawable/ic_one"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="56dp"
+                    android:layout_marginTop="29dp"
+                    android:layout_marginBottom="40dp"
+                    android:textSize="18sp"
+                    android:text="@string/photo"
+                    style="@style/BlackBoldText"/>
+
+                <ImageButton
+                    android:id="@+id/addClothPhotoBtn"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="top|end"
+                    android:layout_marginEnd="32.5dp"
+                    android:layout_marginTop="29dp"
+                    android:layout_marginBottom="36dp"
+                    android:src="@drawable/ic_add_photo"
+                    android:background="@android:color/transparent"/>
+
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_marginTop="12dp"
+                style="@style/FrameLayoutStyle">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="540dp"
+                    style="@style/Shapeable" />
+
+                <EditText
+                    style="@style/EditTextStyle"
+                    android:layout_marginTop="68dp"
+                    android:hint="@string/clothName" />
+
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginBottom="32dp"
+                    android:src="@drawable/ic_two"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="56dp"
+                    android:layout_marginTop="29dp"
+                    android:layout_marginBottom="40dp"
+                    android:textSize="18sp"
+                    android:text="@string/obligatory"
+                    style="@style/BlackBoldText"/>
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="164dp"
+                    android:layout_marginTop="136dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:src="@drawable/ic_light_lilac_background"
+                    android:scaleType="fitXY"/>
+
+                <TextView
+                    android:layout_width="93dp"
+                    android:layout_height="22dp"
+                    android:layout_marginTop="150dp"
+                    android:layout_marginStart="32dp"
+                    android:text="@string/sign"
+                    android:textSize="18sp"
+                    style="@style/BlackBoldText"/>
+
+                <ImageButton
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="top|end"
+                    android:layout_marginEnd="32.5dp"
+                    android:layout_marginTop="152dp"
+                    android:layout_marginBottom="36dp"
+                    android:src="@drawable/ic_info"
+                    android:background="@android:color/transparent"/>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_marginTop="196dp"
+                    style="@style/AddClothLayoutStyle">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:background="@color/lilac"
+                        style="@style/AddClothShapable"
+
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toEndOf="parent"
+                        app:layout_constraintEnd_toStartOf="parent"/>
+
+                    <Space
+                        android:id="@+id/spaceLeft1"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        app:layout_constraintHorizontal_weight="74"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toStartOf="@id/scanImage"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <ImageView
+                        android:id="@+id/scanImage"
+                        android:layout_height="20dp"
+                        android:layout_width="20dp"
+                        android:src="@drawable/ic_scan"
+
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/spaceLeft1"
+                        app:layout_constraintEnd_toStartOf="@id/spaceCenter1"/>
+
+                    <Space
+                        android:id="@+id/spaceCenter1"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        app:layout_constraintHorizontal_weight="8"
+                        app:layout_constraintStart_toEndOf="@id/scanImage"
+                        app:layout_constraintEnd_toStartOf="@id/scanTextView"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/scanTextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:text="@string/scan"
+                        style="@style/WhiteBoldText"
+
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/spaceCenter1"
+                        app:layout_constraintEnd_toStartOf="@id/spaceRight1"/>
+
+                    <Space
+                        android:id="@+id/spaceRight1"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        app:layout_constraintHorizontal_weight="74"
+                        app:layout_constraintStart_toEndOf="@id/scanTextView"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_marginTop="244dp"
+                    style="@style/AddClothLayoutStyle">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:background="@drawable/lilac_light_button_border"
+                        style="@style/AddClothShapable"
+
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toEndOf="parent"
+                        app:layout_constraintEnd_toStartOf="parent"/>
+
+                    <Space
+                        android:id="@+id/spaceLeft2"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        app:layout_constraintHorizontal_weight="63"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toStartOf="@id/enterImage"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <ImageView
+                        android:id="@+id/enterImage"
+                        android:layout_height="20dp"
+                        android:layout_width="20dp"
+                        android:src="@drawable/ic_pen"
+
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/spaceLeft2"
+                        app:layout_constraintEnd_toStartOf="@id/spaceCenter2"/>
+
+                    <Space
+                        android:id="@+id/spaceCenter2"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        app:layout_constraintHorizontal_weight="8"
+                        app:layout_constraintStart_toEndOf="@id/enterImage"
+                        app:layout_constraintEnd_toStartOf="@id/enterTextView"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/enterTextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:text="Ввести вручную"
+                        style="@style/LilacLightText"
+
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toEndOf="@id/spaceCenter2"
+                        app:layout_constraintEnd_toStartOf="@id/spaceRight2"/>
+
+                    <Space
+                        android:id="@+id/spaceRight2"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        app:layout_constraintHorizontal_weight="63"
+                        app:layout_constraintStart_toEndOf="@id/enterTextView"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="320dp"
+                    android:textSize="18sp"
+                    android:text="Cостав"
+                    style="@style/BlackBoldText"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="top|end"
+                    android:layout_marginEnd="121dp"
+                    android:layout_marginTop="320dp"
+                    android:textSize="18sp"
+                    android:text="Цвет"
+                    style="@style/BlackBoldText"/>
+
+                <FrameLayout
+                    android:layout_marginTop="352dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_width="144dp"
+                    android:layout_height="40dp"
+                    style="@style/AddClothLayoutStyle">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:background="@drawable/lilac_light_button_border"
+                        style="@style/AddClothShapable" />
+
+                    <ImageView
+                        android:layout_marginStart="24.5dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_height="20dp"
+                        android:layout_width="20dp"
+                        android:src="@drawable/ic_plus" />
+
+
+                    <TextView
+                        android:layout_marginStart="52.5dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:text="Добавить"
+                        style="@style/LilacLightText"/>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:layout_gravity="top|end"
+                    android:layout_marginTop="352dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_width="144dp"
+                    android:layout_height="40dp"
+                    style="@style/AddClothLayoutStyle">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:background="@drawable/lilac_light_button_border"
+                        style="@style/AddClothShapable" />
+
+                    <ImageView
+                        android:layout_marginStart="24.5dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_height="20dp"
+                        android:layout_width="20dp"
+                        android:src="@drawable/ic_plus" />
+
+                    <TextView
+                        android:layout_marginStart="52.5dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:text="Добавить"
+                        style="@style/LilacLightText" />
+                </FrameLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="412dp"
+                    android:textSize="18sp"
+                    android:text="Cезон"
+                    style="@style/BlackBoldText"/>
+
+                <FrameLayout
+                    android:layout_marginTop="444dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_width="112dp"
+                    android:layout_height="32dp"
+                    style="@style/AddClothLayoutStyle">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:background="@drawable/gray_button_border"
+                        android:layout_width="112dp"
+                        android:layout_height="32dp"
+                        style="@style/AddClothShapable" />
+
+                    <ImageView
+                        android:layout_marginStart="8dp"
+                        android:layout_marginTop="7dp"
+                        android:layout_height="18dp"
+                        android:layout_width="18dp"
+                        android:src="@drawable/ic_t_shirt" />
+
+                    <TextView
+                        android:layout_marginStart="34dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_width="66dp"
+                        android:layout_height="20dp"
+                        android:text="Всесезон"
+                        style="@style/AddClothTextViewStyle"/>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:layout_marginTop="484dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_width="84dp"
+                    android:layout_height="32dp"
+                    style="@style/AddClothLayoutStyle">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:background="@drawable/gray_button_border"
+                        android:layout_width="84dp"
+                        android:layout_height="32dp"
+                        style="@style/AddClothShapable" />
+
+                    <ImageView
+                        android:layout_marginStart="8dp"
+                        android:layout_marginTop="7dp"
+                        android:layout_height="18dp"
+                        android:layout_width="18dp"
+                        android:src="@drawable/ic_sun" />
+
+                    <TextView
+                        android:layout_marginStart="34dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_width="34dp"
+                        android:layout_height="20dp"
+                        android:text="Лето"
+                        style="@style/AddClothTextViewStyle"/>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:layout_marginTop="446dp"
+                    android:layout_marginStart="136dp"
+                    android:layout_width="126dp"
+                    android:layout_height="32dp"
+                    style="@style/AddClothLayoutStyle">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:background="@drawable/gray_button_border"
+                        android:layout_width="126dp"
+                        android:layout_height="32dp"
+                        style="@style/AddClothShapable" />
+
+                    <ImageView
+                        android:layout_marginStart="8dp"
+                        android:layout_marginTop="7dp"
+                        android:layout_height="18dp"
+                        android:layout_width="18dp"
+                        android:src="@drawable/ic_leaf_2" />
+
+                    <TextView
+                        android:layout_marginStart="34dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_width="76dp"
+                        android:layout_height="20dp"
+                        android:text="Демисезон"
+                        style="@style/AddClothTextViewStyle"/>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:layout_marginTop="484dp"
+                    android:layout_marginStart="108dp"
+                    android:layout_width="85dp"
+                    android:layout_height="32dp"
+                    style="@style/AddClothLayoutStyle">
+
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:background="@drawable/gray_button_border"
+                        android:layout_width="85dp"
+                        android:layout_height="32dp"
+                        style="@style/AddClothShapable" />
+
+                    <ImageView
+                        android:layout_marginStart="8dp"
+                        android:layout_marginTop="7dp"
+                        android:layout_height="18dp"
+                        android:layout_width="18dp"
+                        android:src="@drawable/ic_snow" />
+
+                    <TextView
+                        android:layout_marginStart="34dp"
+                        android:layout_marginTop="6dp"
+                        android:layout_width="35dp"
+                        android:layout_height="20dp"
+                        android:text="Зима"
+                        style="@style/AddClothTextViewStyle"/>
+                </FrameLayout>
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_marginTop="12dp"
+                style="@style/FrameLayoutStyle">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="408dp"
+                    style="@style/Shapeable" />
+
+                <ImageView
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginBottom="32dp"
+                    android:src="@drawable/ic_three"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="56dp"
+                    android:layout_marginTop="29dp"
+                    android:layout_marginBottom="40dp"
+                    android:textSize="18sp"
+                    android:text="Дополнительно"
+                    style="@style/BlackBoldText"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="64dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:background="@drawable/gray_button_border"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:layout_gravity="center_vertical"
+                        android:text="Категория"
+                        android:textSize="16sp"
+                        style="@style/BlackBoldText"/>
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_marginEnd="12dp"
+                        android:src="@drawable/ic_chevron"
+                        android:layout_gravity="center_vertical"
+                        android:contentDescription="Выбрать категорию" />
+
+                </LinearLayout>
+
+                <EditText
+                    style="@style/EditTextStyle"
+                    android:layout_marginTop="128dp"
+                    android:hint="Бренд" />
+
+                <EditText
+                    style="@style/EditTextStyle"
+                    android:layout_marginTop="188dp"
+                    android:hint="Заметки" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="264dp"
+                    android:textSize="18sp"
+                    android:text="Папка"
+                    style="@style/BlackBoldText"/>
+
+                <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="72dp"
+                    android:layout_marginTop="296dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:scrollbars="none">
+                    
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <ImageButton
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="8.5dp"
+                            android:layout_marginTop="4dp"
+                            android:src="@drawable/ic_plus_with_border"
+                            android:background="@android:color/transparent"/>
+
+                        <ImageButton
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:layout_marginStart="71dp"
+                            android:src="@drawable/ic_orange_folder"
+                            android:background="@android:color/transparent"/>
+                        
+                        <TextView
+                            android:layout_width="76dp"
+                            android:layout_height="20dp"
+                            android:layout_marginTop="52dp"
+                            android:layout_marginStart="57dp"
+                            android:gravity="center"
+                            android:text="летнее"
+                            android:textSize="16sp"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            style="@style/GrayText"/>
+
+                        <ImageButton
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:layout_marginStart="155.5dp"
+                            android:src="@drawable/ic_green_folder"
+                            android:background="@android:color/transparent"/>
+
+                        <TextView
+                            android:layout_width="76dp"
+                            android:layout_height="20dp"
+                            android:layout_marginTop="52dp"
+                            android:layout_marginStart="141.5dp"
+                            android:gravity="center"
+                            android:text="домашнее"
+                            android:textSize="16sp"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            style="@style/GrayText"/>
+
+                        <ImageButton
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:layout_marginStart="240dp"
+                            android:src="@drawable/ic_blue_folder"
+                            android:background="@android:color/transparent"/>
+
+                        <TextView
+                            android:layout_width="76dp"
+                            android:layout_height="20dp"
+                            android:layout_marginTop="52dp"
+                            android:layout_marginStart="226dp"
+                            android:gravity="center"
+                            android:text="офис"
+                            android:textSize="16sp"
+                            android:maxLines="1"
+                            android:ellipsize="end"
+                            style="@style/GrayText"/>
+                    </FrameLayout>
+                    
+                </ScrollView>
+
+                <View
+                    android:layout_gravity="start|bottom"
+                    android:layout_width="120dp"
+                    android:layout_height="4dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginBottom="24dp"
+                    android:background="@drawable/scrollbar_shape"
+                    android:clickable="false"
+                    android:focusable="false"
+                    android:importantForAccessibility="no"
+                    android:visibility="visible" />
+            </FrameLayout>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="22dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="24dp"
+                android:text="Сохранить"
+                style="@style/LilacButton"
+                android:backgroundTint="@color/gray_light"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <View
+        android:id="@+id/scrollThumb"
+        android:layout_marginTop="56dp"
+        android:layout_marginEnd="6dp"
+        android:layout_width="4dp"
+        android:layout_height="120dp"
+        android:layout_gravity="top|end"
+        android:background="@drawable/scrollbar_shape"
+        android:clickable="false"
+        android:focusable="false"
+        android:importantForAccessibility="no"
+        android:visibility="visible" />
+
+</FrameLayout>

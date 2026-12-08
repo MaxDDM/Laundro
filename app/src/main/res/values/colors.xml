@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="input_black">#1D1B20</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray">#585A5E</color>
+    <color name="gray_light">#D6D6DF</color>
+    <color name="gray_middle">#7B7D84</color>
+    <color name="lilac">#A186FF</color>
+    <color name="lilac_light">#BAA9F7</color>
+</resources>

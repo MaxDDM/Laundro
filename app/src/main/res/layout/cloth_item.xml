@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:layout_width="158dp"
+    android:layout_height="275dp"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="0dp"
+    android:background="@color/white"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="183dp"
+        android:src="@drawable/ic_cloth_placeholder"/>
+
+    <TextView
+        android:layout_width="134dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="195dp"
+        android:layout_marginEnd="12dp"
+        android:gravity="start"
+        android:textSize="12sp"
+        style="@style/BlackBoldText" />
+    
+    <TextView
+        android:layout_width="134dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="217dp"
+        android:layout_marginEnd="12dp"
+        android:gravity="start"
+        android:textSize="12sp"
+        style="@style/GrayText"/>
+
+    <ImageView
+        android:layout_width="152dp"
+        android:layout_height="32dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="8dp"
+        android:src="@drawable/ic_pic_for_cloth_item"/>
+
+    <ImageButton
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:clickable="true"
+        android:focusable="true"
+        app:srcCompat="@drawable/ic_leaf"
+        android:background="@android:color/transparent"/>
+
+    <ImageButton
+        android:background="@android:color/transparent"
+        app:srcCompat="@drawable/ic_choose_inactive"
+        android:visibility="gone"
+        style="@style/ClothesChooseButtonStyle"/>
+
+    <ImageButton
+        android:background="@drawable/ic_choose_cloth_container"
+        app:srcCompat="@drawable/ic_choose_mark"
+        android:visibility="gone"
+        style="@style/ClothesChooseButtonStyle"/>
+
+</com.google.android.material.card.MaterialCardView>
